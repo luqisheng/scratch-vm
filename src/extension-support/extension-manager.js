@@ -26,7 +26,10 @@ const defaultBuiltinExtensions = {
     boost: () => require('../extensions/scratch3_boost'),
     gdxfor: () => require('../extensions/scratch3_gdx_for'),
     // tw: core extension
-    tw: () => require('../extensions/tw')
+    tw: () => require('../extensions/tw'),
+    // 数学计算扩展
+    mathCalc: () => require('../extensions/scratch3_math_calc'),
+    printMessage: () => require('../extensions/print-message')
 };
 
 /**
