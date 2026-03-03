@@ -29,7 +29,8 @@ const defaultBuiltinExtensions = {
     tw: () => require('../extensions/tw'),
     // 数学计算扩展
     mathCalc: () => require('../extensions/scratch3_math_calc'),
-    printMessage: () => require('../extensions/print-message')
+    printMessage: () => require('../extensions/print-message'),
+    myTest: () => require('../extensions/my_test')
 };
 
 /**
